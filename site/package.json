@@ -1,0 +1,8 @@
+{
+  "name": "matchday-baby-site",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": ">=7"
+  }
+}

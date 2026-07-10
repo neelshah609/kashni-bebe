@@ -1,0 +1,17 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# pretty API paths -> serverless functions
+[[redirects]]
+  from = "/api/worldcup"
+  to = "/.netlify/functions/worldcup"
+  status = 200
+
+[[redirects]]
+  from = "/api/votes"
+  to = "/.netlify/functions/votes"
+  status = 200
